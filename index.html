@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="average">Average Grade:</h1>
+
+  <section id="form-section">
+    <h2>Add Student</h2>
+    <form id="studentForm">
+      <input type="text" id="name" placeholder="Student name" required>
+      <input type="number" id="grade" placeholder="Grade 0-100" required>
+      <button type="submit">Add</button>
+    </form>
+    <button id="saveBtn">Save All</button>
+  </section>
+
+  <main id="students"></main>
+
+  <section id="user-section">
+    <h2>Fetched Users</h2>
+    <p id="userCount"></p>
+    <ul id="userList"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
